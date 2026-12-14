@@ -1,0 +1,12 @@
+{
+  "ablation": "hybrid-reranker",
+  "status": "NOT YET RUN",
+  "reason": "OPENAI_API_KEY not configured",
+  "config": {
+    "name": "hybrid-reranker",
+    "mode": "hybrid",
+    "alpha": 0.5,
+    "rerank": true
+  },
+  "question_count": 40
+}

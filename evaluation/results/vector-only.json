@@ -1,0 +1,12 @@
+{
+  "ablation": "vector-only",
+  "status": "NOT YET RUN",
+  "reason": "OPENAI_API_KEY not configured",
+  "config": {
+    "name": "vector-only",
+    "mode": "vector",
+    "alpha": 1.0,
+    "rerank": false
+  },
+  "question_count": 40
+}

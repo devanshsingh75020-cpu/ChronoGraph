@@ -1,0 +1,12 @@
+{
+  "ablation": "hybrid-0.3",
+  "status": "NOT YET RUN",
+  "reason": "OPENAI_API_KEY not configured",
+  "config": {
+    "name": "hybrid-0.3",
+    "mode": "hybrid",
+    "alpha": 0.3,
+    "rerank": false
+  },
+  "question_count": 40
+}

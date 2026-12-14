@@ -1,0 +1,12 @@
+{
+  "ablation": "graph-only",
+  "status": "NOT YET RUN",
+  "reason": "OPENAI_API_KEY not configured",
+  "config": {
+    "name": "graph-only",
+    "mode": "graph",
+    "alpha": 0.0,
+    "rerank": false
+  },
+  "question_count": 40
+}

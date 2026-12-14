@@ -1,0 +1,636 @@
+{
+  "ablation": "hybrid-0.6",
+  "status": "completed",
+  "config": {
+    "name": "hybrid-0.6",
+    "mode": "hybrid",
+    "alpha": 0.6,
+    "rerank": false
+  },
+  "metrics": {
+    "faithfulness": null,
+    "answer_relevancy": null,
+    "context_precision": null,
+    "context_recall": null
+  },
+  "avg_latency_ms": 8938.83,
+  "by_type": {
+    "simple": {
+      "count": 14,
+      "avg_latency_ms": 10018.58,
+      "errors": 0
+    },
+    "multi-hop": {
+      "count": 12,
+      "avg_latency_ms": 9424.77,
+      "errors": 0
+    },
+    "temporal": {
+      "count": 14,
+      "avg_latency_ms": 7442.57,
+      "errors": 0
+    }
+  },
+  "records": [
+    {
+      "id": "q01",
+      "type": "simple",
+      "question": "What is the valuation and total funding raised by OpenAI in its October 2024 round?",
+      "ground_truth": "OpenAI raised $6.6 billion at a $157 billion post-money valuation in October 2024.",
+      "answer": "Based on the provided contexts, there is no information available regarding the valuation or total funding raised by OpenAI in its October 2024 round.",
+      "contexts": [],
+      "latency_ms": 10754.83,
+      "tokens": {
+        "request_tokens": 46,
+        "response_tokens": 30,
+        "total_tokens": 76
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q02",
+      "type": "simple",
+      "question": "How much has Amazon committed to Anthropic as of late 2024?",
+      "ground_truth": "Amazon committed a total of $8 billion ($4 billion initial + $4 billion follow-on) to Anthropic.",
+      "answer": "I am sorry, but the provided contexts do not contain information to answer your question.",
+      "contexts": [],
+      "latency_ms": 10862.68,
+      "tokens": {
+        "request_tokens": 43,
+        "response_tokens": 17,
+        "total_tokens": 60
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q03",
+      "type": "simple",
+      "question": "What is Scale AI's valuation following its Series F round led by Accel?",
+      "ground_truth": "Scale AI reached a $13.8 billion valuation in its $1 billion Series F round.",
+      "answer": "Based on the provided contexts, there is no information available regarding Scale AI's valuation.",
+      "contexts": [],
+      "latency_ms": 5285.58,
+      "tokens": {
+        "request_tokens": 43,
+        "response_tokens": 18,
+        "total_tokens": 61
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q04",
+      "type": "simple",
+      "question": "What is Databricks' annualized revenue run-rate reported in 2024?",
+      "ground_truth": "Databricks crossed a $2.4 billion annualized revenue run-rate growing over 60% year-over-year.",
+      "answer": "Based on the provided contexts, there is no information available regarding Databricks' annualized revenue run-rate reported in 2024.",
+      "contexts": [],
+      "latency_ms": 6707.15,
+      "tokens": {
+        "request_tokens": 45,
+        "response_tokens": 29,
+        "total_tokens": 74
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q05",
+      "type": "simple",
+      "question": "What are the core technical specifications and transistor count of Nvidia's Blackwell B200 GPU?",
+      "ground_truth": "The Nvidia Blackwell B200 contains 208 billion transistors manufactured on a custom TSMC 4NP process with dual-die packaging.",
+      "answer": "Based on the provided contexts, there is no information available regarding the core technical specifications and transistor count of Nvidia's Blackwell B200 GPU.",
+      "contexts": [],
+      "latency_ms": 10913.8,
+      "tokens": {
+        "request_tokens": 46,
+        "response_tokens": 30,
+        "total_tokens": 76
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q06",
+      "type": "simple",
+      "question": "What is Google's flagship multimodal model family announced across Ultra, Pro, and Flash?",
+      "ground_truth": "Google's flagship multimodal model family is Gemini (Gemini 1.5 Pro, Gemini 1.5 Flash, and Gemini Ultra).",
+      "answer": "Based on the provided contexts, there is no information available to answer your question.",
+      "contexts": [],
+      "latency_ms": 12250.53,
+      "tokens": {
+        "request_tokens": 44,
+        "response_tokens": 16,
+        "total_tokens": 60
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q07",
+      "type": "simple",
+      "question": "Who was appointed CEO of Microsoft AI to lead consumer AI and Copilot initiatives?",
+      "ground_truth": "Mustafa Suleyman, co-founder of DeepMind and Inflection AI, was appointed CEO of Microsoft AI.",
+      "answer": "Based on the provided contexts, there is no information available to answer who was appointed CEO of Microsoft AI.",
+      "contexts": [],
+      "latency_ms": 5820.83,
+      "tokens": {
+        "request_tokens": 42,
+        "response_tokens": 21,
+        "total_tokens": 63
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q08",
+      "type": "simple",
+      "question": "What agreement does Apple have with OpenAI for iOS 18 integration?",
+      "ground_truth": "Apple partnered with OpenAI to integrate ChatGPT into Siri and system-wide writing tools in iOS 18 without upfront cash payments.",
+      "answer": "I am sorry, but I do not have access to any contexts to answer your question.",
+      "contexts": [],
+      "latency_ms": 10641.18,
+      "tokens": {
+        "request_tokens": 40,
+        "response_tokens": 18,
+        "total_tokens": 58
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q09",
+      "type": "simple",
+      "question": "What is TSMC's role in packaging high-performance AI chips for Nvidia?",
+      "ground_truth": "TSMC provides Chip-on-Wafer-on-Substrate (CoWoS) advanced packaging, which represents the primary supply bottleneck for AI accelerators.",
+      "answer": "Based on the provided contexts, there is no information available to answer your question.",
+      "contexts": [],
+      "latency_ms": 15457.86,
+      "tokens": {
+        "request_tokens": 43,
+        "response_tokens": 16,
+        "total_tokens": 59
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q10",
+      "type": "simple",
+      "question": "What regulatory act was passed by the European Union in 2024 governing artificial intelligence?",
+      "ground_truth": "The EU AI Act was officially adopted in 2024 establishing a risk-based tier system for general-purpose AI and systemic foundation models.",
+      "answer": "Based on the provided contexts, there is no information available regarding a regulatory act passed by the European Union in 2024 governing artificial intelligence.",
+      "contexts": [],
+      "latency_ms": 8510.56,
+      "tokens": {
+        "request_tokens": 45,
+        "response_tokens": 30,
+        "total_tokens": 75
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q11",
+      "type": "simple",
+      "question": "What open-source model family did Meta release that competes with proprietary frontier models?",
+      "ground_truth": "Meta released the Llama 3 and Llama 3.1 model family, including 8B, 70B, and 405B parameter models.",
+      "answer": "Based on the provided contexts, there is no information available to answer your question.",
+      "contexts": [],
+      "latency_ms": 13088.18,
+      "tokens": {
+        "request_tokens": 42,
+        "response_tokens": 16,
+        "total_tokens": 58
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q12",
+      "type": "simple",
+      "question": "What percentage of enterprise AI projects were reported as transitioning from proof-of-concept to production in 2024?",
+      "ground_truth": "Approximately 25% to 35% of enterprise AI proofs-of-concept transitioned into full production during 2024.",
+      "answer": "Based on the provided contexts, there is no information available regarding the percentage of enterprise AI projects transitioning from proof-of-concept to production in 2024. Therefore, I cannot answer the question.",
+      "contexts": [],
+      "latency_ms": 13264.15,
+      "tokens": {
+        "request_tokens": 51,
+        "response_tokens": 42,
+        "total_tokens": 93
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q13",
+      "type": "simple",
+      "question": "Which company acquired Run:ai to enhance AI workload orchestration on GPU clusters?",
+      "ground_truth": "Nvidia acquired Run:ai to improve GPU cluster orchestration and dynamic resource allocation.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question.",
+      "contexts": [],
+      "latency_ms": 4861.29,
+      "tokens": {
+        "request_tokens": 41,
+        "response_tokens": 16,
+        "total_tokens": 57
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q14",
+      "type": "simple",
+      "question": "What custom silicon does Google deploy in its datacenters for AI training and inference?",
+      "ground_truth": "Google deploys Tensor Processing Units (TPUs), specifically TPU v5p and TPU v5e.",
+      "answer": "Based on the provided contexts, there is no information available to answer your question.",
+      "contexts": [],
+      "latency_ms": 11841.54,
+      "tokens": {
+        "request_tokens": 43,
+        "response_tokens": 16,
+        "total_tokens": 59
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q15",
+      "type": "multi-hop",
+      "question": "How does Microsoft's relationship with OpenAI impact its reliance on Nvidia hardware and custom silicon development?",
+      "ground_truth": "Microsoft invests heavily in OpenAI, which requires hundreds of thousands of Nvidia GPUs hosted on Azure. To mitigate supplier concentration and reduce compute costs, Microsoft developed its custom Maia 100 AI accelerator while simultaneously maintaining Azure as OpenAI's exclusive cloud provider.",
+      "answer": "Based on the provided contexts, there is no information available to answer how Microsoft's relationship with OpenAI impacts its reliance on Nvidia hardware and custom silicon development.",
+      "contexts": [],
+      "latency_ms": 8101.88,
+      "tokens": {
+        "request_tokens": 45,
+        "response_tokens": 31,
+        "total_tokens": 76
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q16",
+      "type": "multi-hop",
+      "question": "What multi-party dependencies connect Apple's private cloud compute, TSMC silicon manufacturing, and OpenAI ChatGPT integration?",
+      "ground_truth": "Apple builds Private Cloud Compute using Apple Silicon produced by TSMC on advanced 3nm nodes. For complex general queries exceeding on-device capabilities, Apple routes queries to OpenAI's ChatGPT hosted in cloud data centers powered by Nvidia GPUs.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question.",
+      "contexts": [],
+      "latency_ms": 10766.45,
+      "tokens": {
+        "request_tokens": 49,
+        "response_tokens": 16,
+        "total_tokens": 65
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q17",
+      "type": "multi-hop",
+      "question": "How did executive departures from DeepMind and OpenAI lead to competing frontier labs and cloud provider alliances?",
+      "ground_truth": "Former DeepMind researchers founded Inflection AI (whose team later joined Microsoft) and Mistral AI, while former OpenAI executives founded Anthropic (partnered with Amazon and Google). This created multi-cloud alliances where AWS and GCP back Anthropic to compete against Microsoft's OpenAI alliance.",
+      "answer": "Based on the provided contexts, there is no information available to answer how executive departures from DeepMind and OpenAI led to competing frontier labs and cloud provider alliances.",
+      "contexts": [],
+      "latency_ms": 7291.76,
+      "tokens": {
+        "request_tokens": 45,
+        "response_tokens": 31,
+        "total_tokens": 76
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q18",
+      "type": "multi-hop",
+      "question": "Trace how TSMC's manufacturing constraints directly limit both Nvidia GPU availability and hyperscaler cloud AI revenues.",
+      "ground_truth": "TSMC's CoWoS packaging capacity is the critical constraint on Nvidia H100 and B200 shipments. Because hyperscalers like AWS, Azure, and Google Cloud depend on these GPUs to serve enterprise workloads, TSMC's packaging bottlenecks throttle cloud AI infrastructure revenue growth.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question.",
+      "contexts": [],
+      "latency_ms": 9032.93,
+      "tokens": {
+        "request_tokens": 47,
+        "response_tokens": 16,
+        "total_tokens": 63
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q19",
+      "type": "multi-hop",
+      "question": "Why did Amazon structure its investment in Anthropic around Trainium and Inferentia chips rather than pure capital?",
+      "ground_truth": "Amazon tied its $8 billion Anthropic investment to multi-year compute commitments on AWS Trainium and Inferentia silicon, ensuring a captive anchor customer for AWS proprietary hardware to compete with Nvidia and Azure.",
+      "answer": "Based on the provided contexts, there is no information available to answer why Amazon structured its investment in Anthropic around Trainium and Inferentia chips rather than pure capital.",
+      "contexts": [],
+      "latency_ms": 8401.26,
+      "tokens": {
+        "request_tokens": 48,
+        "response_tokens": 34,
+        "total_tokens": 82
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q20",
+      "type": "multi-hop",
+      "question": "What regulatory pressures did the FTC apply to Microsoft, OpenAI, Amazon, and Anthropic regarding cloud credits and equity investments?",
+      "ground_truth": "The FTC launched inquiries into whether cloud credits and minority equity stakes allow tech giants to exert de facto control over AI startups without triggering standard Hart-Scott-Rodino merger review filings.",
+      "answer": "Based on the provided contexts, there is no information available to answer your question.",
+      "contexts": [],
+      "latency_ms": 12364.26,
+      "tokens": {
+        "request_tokens": 50,
+        "response_tokens": 16,
+        "total_tokens": 66
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q21",
+      "type": "multi-hop",
+      "question": "How does Meta's open-weights Llama strategy undermine the business models of proprietary model providers like OpenAI and Google?",
+      "ground_truth": "By releasing frontier-grade open-weights models for free, Meta lowers the marginal cost of intelligence to zero, commoditizing model APIs and pressuring proprietary providers (OpenAI, Google) to lower prices while Meta gains community optimizations.",
+      "answer": "I am unable to answer the question as no contexts were retrieved to provide the necessary information.",
+      "contexts": [],
+      "latency_ms": 10355.68,
+      "tokens": {
+        "request_tokens": 50,
+        "response_tokens": 18,
+        "total_tokens": 68
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q22",
+      "type": "multi-hop",
+      "question": "What role does Databricks play alongside Snowflake and hyperscalers in enterprise RAG architectures?",
+      "ground_truth": "Databricks acquired MosaicML and built Vector Search and Unity Catalog governance to enable enterprises to build hybrid RAG applications directly on their lakehouse data without sending sensitive enterprise data to external model APIs.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question.",
+      "contexts": [],
+      "latency_ms": 7651.88,
+      "tokens": {
+        "request_tokens": 45,
+        "response_tokens": 16,
+        "total_tokens": 61
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q23",
+      "type": "multi-hop",
+      "question": "How do geopolitical export restrictions on semiconductor tools to China affect ASML, TSMC, and domestic Chinese alternatives?",
+      "ground_truth": "US export controls prohibit ASML from shipping advanced EUV and immersion DUV lithography systems to Chinese foundries, forcing TSMC to halt advanced node production for Chinese clients while accelerating domestic Chinese development of DUV multipatterning.",
+      "answer": "Based on the provided contexts, there is no information available to answer how geopolitical export restrictions on semiconductor tools to China affect ASML, TSMC, and domestic Chinese alternatives.",
+      "contexts": [],
+      "latency_ms": 9386.87,
+      "tokens": {
+        "request_tokens": 48,
+        "response_tokens": 34,
+        "total_tokens": 82
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q24",
+      "type": "multi-hop",
+      "question": "Compare Google's vertical integration (TPUs to Gemini) with Microsoft's horizontal partnership strategy (OpenAI to Azure).",
+      "ground_truth": "Google owns the entire stack internally from TPU silicon and DeepMind model research to GCP infrastructure and Workspace products. Microsoft relies on an external partnership with OpenAI for frontier models while supplying Azure infrastructure and developing hedging products like Phi-3 and Maia silicon.",
+      "answer": "Based on the provided contexts, there is no information available to compare Google's vertical integration with Microsoft's horizontal partnership strategy.",
+      "contexts": [],
+      "latency_ms": 14137.67,
+      "tokens": {
+        "request_tokens": 51,
+        "response_tokens": 26,
+        "total_tokens": 77
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q25",
+      "type": "multi-hop",
+      "question": "How do patent portfolios in transformer architectures and mixture-of-experts (MoE) create legal moats among major tech companies?",
+      "ground_truth": "Foundational transformer patents from Google (Attention Is All You Need) and MoE routing patents create licensing dependencies and cross-licensing negotiations as competitors scale dense and sparse model architectures.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question.",
+      "contexts": [],
+      "latency_ms": 8208.33,
+      "tokens": {
+        "request_tokens": 52,
+        "response_tokens": 16,
+        "total_tokens": 68
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q26",
+      "type": "multi-hop",
+      "question": "Explain how startup acquisitions in AI infrastructure (e.g. Run:ai, MosaicML) reflect hyperscaler competition in developer lock-in.",
+      "ground_truth": "Acquiring orchestration and fine-tuning platforms allows hardware and data vendors (Nvidia, Databricks) to own the developer runtime layer, locking developers into their proprietary compute or storage ecosystems.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question.",
+      "contexts": [],
+      "latency_ms": 7398.26,
+      "tokens": {
+        "request_tokens": 55,
+        "response_tokens": 16,
+        "total_tokens": 71
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q27",
+      "type": "temporal",
+      "question": "How did Sam Altman's governance role at OpenAI evolve between November 2023 and mid-2024?",
+      "ground_truth": "In November 2023, the non-profit board briefly fired Sam Altman. Following employee and investor revolt, he returned within five days, restructured the board with Larry Summers and Bret Taylor, and in 2024 OpenAI initiated plans to transition into a for-profit benefit corporation.",
+      "answer": "Based on the provided contexts, there is no information available to answer how Sam Altman's governance role at OpenAI evolved between November 2023 and mid-2024.",
+      "contexts": [],
+      "latency_ms": 6325.03,
+      "tokens": {
+        "request_tokens": 52,
+        "response_tokens": 38,
+        "total_tokens": 90
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q28",
+      "type": "temporal",
+      "question": "Trace the evolution of Anthropic's funding rounds from its initial $300M round to the multi-billion AWS investments.",
+      "ground_truth": "Anthropic was founded in 2021 by ex-OpenAI researchers with an initial $124M Series A, followed by Google's $300M investment in early 2023, Amazon's initial $4 billion commitment in late 2023, and a follow-on $4 billion investment in late 2024.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question regarding Anthropic's funding rounds.",
+      "contexts": [],
+      "latency_ms": 9671.29,
+      "tokens": {
+        "request_tokens": 53,
+        "response_tokens": 23,
+        "total_tokens": 76
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q29",
+      "type": "temporal",
+      "question": "What timeline did Apple establish between WWDC 2024 and late 2024 for rolling out Apple Intelligence features?",
+      "ground_truth": "Apple announced Apple Intelligence at WWDC in June 2024, began developer beta testing in iOS 18.1 in October 2024 with basic writing tools, and scheduled full Siri context awareness and OpenAI integration for iOS 18.2 in December 2024.",
+      "answer": "I am sorry, but the provided contexts do not contain information to answer your question.",
+      "contexts": [],
+      "latency_ms": 8122.83,
+      "tokens": {
+        "request_tokens": 53,
+        "response_tokens": 17,
+        "total_tokens": 70
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q30",
+      "type": "temporal",
+      "question": "How did Nvidia's market capitalization progress from pre-ChatGPT 2022 to surpassing $3 trillion in 2024?",
+      "ground_truth": "Nvidia traded below $400 billion market cap in late 2022. Driven by massive enterprise and hyperscaler demand for H100 GPUs following ChatGPT, it crossed $1 trillion in May 2023, $2 trillion in early 2024, and surpassed $3 trillion in June 2024.",
+      "answer": "Based on the provided contexts, there is no information available to answer how Nvidia's market capitalization progressed from pre-ChatGPT 2022 to surpassing $3 trillion in 2024.",
+      "contexts": [],
+      "latency_ms": 3825.75,
+      "tokens": {
+        "request_tokens": 55,
+        "response_tokens": 41,
+        "total_tokens": 96
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q31",
+      "type": "temporal",
+      "question": "Describe the sequence of Google's organizational restructuring from Google Brain and DeepMind to Google DeepMind under Demis Hassabis.",
+      "ground_truth": "In April 2023, Google merged Google Brain and DeepMind into Google DeepMind under Demis Hassabis to unify AI research, consolidating Gemini model development and accelerating shipping across Alphabet.",
+      "answer": "Based on the provided contexts, there is no information available to answer your question.",
+      "contexts": [],
+      "latency_ms": 9629.28,
+      "tokens": {
+        "request_tokens": 51,
+        "response_tokens": 16,
+        "total_tokens": 67
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q32",
+      "type": "temporal",
+      "question": "What shifted in Microsoft's OpenAI partnership terms regarding compute exclusivity between 2019 and 2024?",
+      "ground_truth": "In 2019, Microsoft became OpenAI's exclusive cloud provider in exchange for early access to GPT models. By 2024, rising Azure capacity demands and commercial tensions led OpenAI to contract additional compute with Oracle Cloud alongside Azure.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question regarding Microsoft's OpenAI partnership terms.",
+      "contexts": [],
+      "latency_ms": 9591.81,
+      "tokens": {
+        "request_tokens": 51,
+        "response_tokens": 23,
+        "total_tokens": 74
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q33",
+      "type": "temporal",
+      "question": "How did Meta's Llama release cadence change from Llama 1 in early 2023 to Llama 3.1 in mid-2024?",
+      "ground_truth": "Llama 1 was released in February 2023 under research-only non-commercial license. Llama 2 followed in July 2023 with commercial permissions up to 700M users, and Llama 3 / 3.1 was released in mid-2024 featuring full 405B parameters and synthetic data training rights.",
+      "answer": "Based on the provided contexts, there is no information available to answer how Meta's Llama release cadence changed.",
+      "contexts": [],
+      "latency_ms": 10229.35,
+      "tokens": {
+        "request_tokens": 63,
+        "response_tokens": 23,
+        "total_tokens": 86
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q34",
+      "type": "temporal",
+      "question": "When did the EU AI Act enter into force, and what are the staged compliance milestones for foundation model providers?",
+      "ground_truth": "The EU AI Act entered into force in August 2024, with bans on prohibited AI practices taking effect in February 2025, general-purpose AI model obligations in August 2025, and full regulatory enforcement by 2026.",
+      "answer": "Based on the provided contexts, there is no information available to answer when the EU AI Act entered into force or what the staged compliance milestones for foundation model providers are.",
+      "contexts": [],
+      "latency_ms": 5251.47,
+      "tokens": {
+        "request_tokens": 48,
+        "response_tokens": 33,
+        "total_tokens": 81
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q35",
+      "type": "temporal",
+      "question": "Trace Databricks' valuation trajectory from its 2021 Series H to its 2023-2024 capital raises.",
+      "ground_truth": "Databricks was valued at $38 billion in its August 2021 Series H round, grew to $43 billion in its September 2023 round led by T. Rowe Price, and maintained revenue growth exceeding $2.4 billion into 2024.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question about Databricks' valuation trajectory.",
+      "contexts": [],
+      "latency_ms": 4067.82,
+      "tokens": {
+        "request_tokens": 57,
+        "response_tokens": 23,
+        "total_tokens": 80
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q36",
+      "type": "temporal",
+      "question": "What was the progression of Inflection AI from raising $1.3B in 2023 to its key personnel absorption by Microsoft in March 2024?",
+      "ground_truth": "Inflection AI raised $1.3 billion led by Microsoft and Bill Gates in June 2023 to build Pi. In March 2024, Microsoft hired CEO Mustafa Suleyman, co-founder Kar\u00c3\u00a9n Simonyan, and core staff, paying $650 million in licensing fees to settle liabilities.",
+      "answer": "Based on the provided contexts, there is no information available to answer your question.",
+      "contexts": [],
+      "latency_ms": 4631.36,
+      "tokens": {
+        "request_tokens": 62,
+        "response_tokens": 16,
+        "total_tokens": 78
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q37",
+      "type": "temporal",
+      "question": "How did venture investment in AI startups compare between the 2021 tech bubble, 2022 slowdown, and 2023-2024 generative AI surge?",
+      "ground_truth": "While general venture funding contracted sharply in 2022-2023 following interest rate hikes, generative AI funding exploded in 2023-2024, capturing over 30% of total tech VC dollars led by multi-billion mega-rounds into foundation model labs.",
+      "answer": "Based on the provided contexts, there is no information available to answer how venture investment in AI startups compared between the 2021 tech bubble, 2022 slowdown, and 2023-2024 generative AI surge.",
+      "contexts": [],
+      "latency_ms": 7441.64,
+      "tokens": {
+        "request_tokens": 66,
+        "response_tokens": 52,
+        "total_tokens": 118
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q38",
+      "type": "temporal",
+      "question": "What predictions were made in early 2024 regarding autonomous agent adoption in enterprises versus actual late 2024 deployment reality?",
+      "ground_truth": "Early 2024 predictions anticipated widespread fully autonomous enterprise agents by year-end; reality by late 2024 showed enterprise adoption constrained to human-in-the-loop workflows, verification guardrails, and deterministic tool architectures due to latency and hallucination risks.",
+      "answer": "Based on the provided contexts, there is no information available to answer what predictions were made in early 2024 regarding autonomous agent adoption in enterprises versus actual late 2024 deployment reality.",
+      "contexts": [],
+      "latency_ms": 7878.44,
+      "tokens": {
+        "request_tokens": 54,
+        "response_tokens": 41,
+        "total_tokens": 95
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q39",
+      "type": "temporal",
+      "question": "How did the competitive hierarchy between OpenAI's GPT-4 and Anthropic's Claude change between March 2023 and March 2024?",
+      "ground_truth": "OpenAI held an uncontested frontier lead with GPT-4 in March 2023. In March 2024, Anthropic released Claude 3 Opus, which surpassed GPT-4 on industry benchmarks including MMLU and HumanEval, followed by Claude 3.5 Sonnet establishing leading coding benchmarks in mid-2024.",
+      "answer": "Based on the provided contexts, there is no information available to answer how the competitive hierarchy between OpenAI's GPT-4 and Anthropic's Claude changed between March 2023 and March 2024.",
+      "contexts": [],
+      "latency_ms": 10707.25,
+      "tokens": {
+        "request_tokens": 60,
+        "response_tokens": 46,
+        "total_tokens": 106
+      },
+      "retrieval_errors": []
+    },
+    {
+      "id": "q40",
+      "type": "temporal",
+      "question": "Trace TSMC's node rollout roadmap from 3nm (N3B/N3E) in 2023 to 2nm (N2 with nanosheet GAA) scheduled for 2025.",
+      "ground_truth": "TSMC entered volume production of 3nm with N3B for Apple in late 2023, transitioned to enhanced N3E for broad industry adoption in 2024, and scheduled mass production of 2nm (N2) featuring nanosheet gate-all-around (GAA) transistors for late 2025.",
+      "answer": "Based on the provided contexts, there is no information available to answer the question.",
+      "contexts": [],
+      "latency_ms": 6822.62,
+      "tokens": {
+        "request_tokens": 73,
+        "response_tokens": 16,
+        "total_tokens": 89
+      },
+      "retrieval_errors": []
+    }
+  ]
+}
